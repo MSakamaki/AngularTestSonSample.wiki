@@ -28,6 +28,13 @@ ECサイトっぽいアプリ
 GET /api/products
 ```
 
+|  ID | 説明 |
+|------------|---|
+| productId | 商品ID |
+| productName | 商品名 |
+| price | 価格 |
+| stock | 在庫数 |
+
 ```json
 [{
   "productId": 10,
@@ -44,6 +51,11 @@ GET /api/products
 ```
 POST /api/purchase
 ```
+
+|  ID | 説明 |
+|------------|---|
+| productId | 商品ID |
+| quantity | 購入数 |
 
 ```json
 [{
