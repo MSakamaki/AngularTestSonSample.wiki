@@ -30,10 +30,10 @@ GET /api/products
 
 ```json
 [{
-  productId: 10,
-  productName: "AngaleJP",
-  price: 2000,
-  stock: 10
+  "productId": 10,
+  "productName": "AngaleJP",
+  "price": 2000,
+  "stock": 10
 },{
   ...
 }]
@@ -47,8 +47,8 @@ POST /api/purchase
 
 ```json
 [{
-  productId: 10,
-  quantity: 5
+  "productId": 10,
+  "quantity": 5
 },{
   ...
 }]
