@@ -18,3 +18,38 @@ ECサイトっぽいアプリ
     + 中の商品は個数を減らしたりできる(ゼロになると商品はリストから消える)
     + 購入
       + 今ある商品の合計額を出して、購入完了できる。
+
+
+### API仕様
+
+#### 商品一覧取得
+
+```
+GET /api/products
+```
+
+```json
+[{
+  productId: 10,
+  productName: "AngaleJP",
+  price: 2000,
+  stock: 10
+},{
+  ...
+}]
+```
+
+#### 商品購入
+
+```
+POST /api/purchase
+```
+
+```json
+[{
+  productId: 10,
+  quantity: 5
+},{
+  ...
+}]
+```
