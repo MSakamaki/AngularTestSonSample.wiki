@@ -9,7 +9,7 @@ ECサイトっぽいアプリ
 
  1. 商品一覧
     + 商品の検索(filter)
-    + 商品の追加(１〜各商品の上限まで)
+    + 商品の追加
       + カートに商品を入れる
     + 購入
       + 今ある商品の合計額を出して、送り先入力に遷移
@@ -36,14 +36,12 @@ GET /api/products
 | productId | 商品ID |
 | productName | 商品名 |
 | price | 価格 |
-| stock | 在庫数 |
 
 ```json
 [{
   "productId": 10,
   "productName": "AngaleJP",
-  "price": 2000,
-  "stock": 10
+  "price": 2000
 },{
   ...
 }]
