@@ -57,12 +57,13 @@ POST /api/purchase
 
 |  ID Lv1 | ID Lv2  | 説明 |
 |------------|------------|---|
-| firstName || 名前(名) |
-| lastName || 名前(姓) |
-| tel ||電話番号|
-| mailaddress || メールアドレス |
-| ├─|productId| 商品ID |
-| └─|quantity| 購入数 |
+|firstName || 名前(名) |
+|lastName || 名前(姓) |
+|tel ||電話番号|
+|mailaddress || メールアドレス |
+|purchases||購入品リスト|
+|├─|productId| 商品ID |
+|└─|quantity| 購入数 |
 
 ```json
 
@@ -71,7 +72,7 @@ POST /api/purchase
 "lastName":"山田",
 "tel":"00000000000",
 "mailaddress":"example@angular.co.jp",
-  [{
+"purchases": [{
     "productId": 10,
     "quantity": 5
   },{
