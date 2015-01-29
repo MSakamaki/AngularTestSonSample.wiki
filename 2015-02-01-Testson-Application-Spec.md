@@ -60,6 +60,7 @@ POST /api/purchase
 |firstName || 名前(名) |
 |lastName || 名前(姓) |
 |tel ||電話番号|
+|address || 住所 |
 |mailaddress || メールアドレス |
 |purchases||購入品リスト|
 |├─|productId| 商品ID |
@@ -71,6 +72,7 @@ POST /api/purchase
 "firstName":"太郎",
 "lastName":"山田",
 "tel":"00000000000",
+"address": "東京都港区○○ １−１−１",
 "mailaddress":"example@angular.co.jp",
 "purchases": [{
     "productId": 10,
