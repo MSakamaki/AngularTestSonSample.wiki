@@ -55,16 +55,27 @@ GET /api/products
 POST /api/purchase
 ```
 
-|  ID | 説明 |
-|------------|---|
-| productId | 商品ID |
-| quantity | 購入数 |
+|  ID Lv1 | ID Lv2  | 説明 |
+|------------|------------|---|
+| firstName || 名前(名) |
+| lastName || 名前(姓) |
+| tel ||電話番号|
+| mailaddress || メールアドレス |
+| ├─|productId| 商品ID |
+| └─|quantity| 購入数 |
 
 ```json
-[{
-  "productId": 10,
-  "quantity": 5
-},{
-  ...
-}]
+
+{
+"firstName":"太郎",
+"lastName":"山田",
+"tel":"00000000000",
+"mailaddress":"example@angular.co.jp",
+  [{
+    "productId": 10,
+    "quantity": 5
+  },{
+    ...
+  }]
+}
 ```
