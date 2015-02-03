@@ -3,16 +3,15 @@
 
 2015/02/01に@mixi様で開かれたテストソンの資料まとめです。
 
-
 ## チームA
 
-
+protractorの使い方に重点を置いてハックしたチーム
 
 [リポジトリ](https://github.com/shunjikonishi/AngularTestSonSample)
 
 ## チームB
 
-テストしやすいようにリファクタしつつ、カバレッジ率意識しながら作業したチーム
+テストしやすいようにリファクタしつつ、単体テストとカバレッジ率を意識しながら作業したチーム
 
 [リポジトリ](https://github.com/jooohn/AngularTestSonSample/tree/develop)
 
