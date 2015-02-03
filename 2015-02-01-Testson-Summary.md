@@ -51,6 +51,7 @@ AngularJS（とそのテスト）の経験がある人はおらず、手探り�
 
 テストしやすい書き方とは？、という話し合いを詰めて行ったチーム
 
-[チームD発表資料](https://drive.google.com/file/d/0Bwz0REXLtGT2Yk83WmFISjRNUG8/preview)
+[リポジトリ](https://github.com/Kuniwak/AngularTestSonSample)
 
+[チームD発表資料](https://drive.google.com/file/d/0Bwz0REXLtGT2Yk83WmFISjRNUG8/preview)
 
