@@ -6,15 +6,15 @@
 
 ## チームA
 
+
+
 [リポジトリ](https://github.com/shunjikonishi/AngularTestSonSample)
 
 ## チームB
 
-ツールの使い方と学習から開始
-テストしやすいようにリファクタしつつ、カバレッジ率意識しながら作業
+テストしやすいようにリファクタしつつ、カバレッジ率意識しながら作業したチーム
 
 [リポジトリ](https://github.com/jooohn/AngularTestSonSample/tree/develop)
-
 
 #### 発表資料(KPT)
 
@@ -42,7 +42,7 @@
 
 ## チームC
 
-AngularJS（とそのテスト）の経験がある人はおらず、手探りに試行錯誤しつつ進む。
+AngularJS（とそのテスト）の経験がある人はおらず、手探りに試行錯誤しつつ進んだチーム
 
 [リポジトリ](https://github.com/yusuke-nozoe/AngularTestSonSample/tree/nozoe)
 
@@ -50,8 +50,7 @@ AngularJS（とそのテスト）の経験がある人はおらず、手探り�
 
 ## チームD
 
-テストしやすいリファクタリングとは、という話し合いからアプローチ、
-成果物としてテストしやすいコードにするためにはと言うスライド
+テストしやすい書き方とは？、という話し合いを詰めて行ったチーム
 
 [チームD発表資料](https://drive.google.com/file/d/0Bwz0REXLtGT2Yk83WmFISjRNUG8/preview)
 
